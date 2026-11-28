@@ -13,4 +13,4 @@ adb8b9020a688a07cf230594aba5bb001fab37915faf0d5f48ff1e5c4e5ab69e  v2.6.1/python3
 1531092a9f45d414a6b12c1386ed82b178235f590708bef787d5117a919a35c3  v2.6.1/python3.9/aarch64/enigma2-plugin-extensions-ipaudioplus_2.6.1_aarch64_py3.9.ipk
 4e680ba6a5b72fb9a0919e22325e81e6088ba4c4f76656c8027f8ba41112d037  v2.6.1/python3.9/arm/enigma2-plugin-extensions-ipaudioplus_2.6.1_arm_py3.9.ipk
 859ac04f73655a8129e44c661bc5f3963f3848aa180a470f607af51aa3304535  v2.6.1/python3.9/mipsel/enigma2-plugin-extensions-ipaudioplus_2.6.1_mipsel_py3.9.ipk
-e7256945fbd66d616bd07b1d176fd0ec7161f5d5c26d06eb457120976483bc45  installer.sh
+01670a40549fb68450355ae6279e0066f2e05c3ad7d425fb3b43b015e4c0acc9  installer.sh

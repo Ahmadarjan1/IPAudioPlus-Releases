@@ -5,7 +5,7 @@
 # POSIX sh (works with BusyBox ash and bash). The installed plugin is only replaced after the new
 # package was downloaded and checked; if opkg fails, the old plugin stays as it was.
 # ------------------------------------------------------------------
-VERSION="2.6.1"
+VERSION="2.6.0"
 CHANNEL="Beta"
 BASE_URL="https://raw.githubusercontent.com/Ahmadarjan1/IPAudioPlus-Releases/main"
 PKG="enigma2-plugin-extensions-ipaudioplus"
